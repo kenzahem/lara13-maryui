@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 use App\Models\User;
 use Illuminate\Support\Collection;
@@ -96,3 +96,4 @@ new class extends Component {
         </x-slot:actions>
     </x-drawer>
 </div>
+
